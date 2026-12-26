@@ -1,0 +1,86 @@
+[
+  {
+    "second": 0,
+    "centroid": 244.5,
+    "rmsDB": -18.92,
+    "spectralDistance": null,
+    "impactDB": -15.2
+  },
+  {
+    "second": 2,
+    "centroid": 353.1,
+    "rmsDB": -17.32,
+    "spectralDistance": 0.386,
+    "impactDB": -14.0
+  },
+  {
+    "second": 4,
+    "centroid": 588.2,
+    "rmsDB": -19.77,
+    "spectralDistance": 0.428,
+    "impactDB": -14.5
+  },
+  {
+    "second": 6,
+    "centroid": 303.2,
+    "rmsDB": -15.01,
+    "spectralDistance": 0.509,
+    "impactDB": -12.4
+  },
+  {
+    "second": 8,
+    "centroid": 87.5,
+    "rmsDB": -15.34,
+    "spectralDistance": 0.81,
+    "impactDB": -12.3
+  },
+  {
+    "second": 10,
+    "centroid": 691.5,
+    "rmsDB": -19.06,
+    "spectralDistance": 0.773,
+    "impactDB": -15.5
+  },
+  {
+    "second": 12,
+    "centroid": 324.4,
+    "rmsDB": -19.04,
+    "spectralDistance": 0.443,
+    "impactDB": -15.3
+  },
+  {
+    "second": 14,
+    "centroid": 196.7,
+    "rmsDB": -16.09,
+    "spectralDistance": 0.456,
+    "impactDB": -13.0
+  },
+  {
+    "second": 16,
+    "centroid": 725.7,
+    "rmsDB": -16.12,
+    "spectralDistance": 0.755,
+    "impactDB": -17.0
+  },
+  {
+    "second": 18,
+    "centroid": 495.8,
+    "rmsDB": -16.39,
+    "spectralDistance": 0.397,
+    "impactDB": -15.9
+  },
+  {
+    "second": 20,
+    "centroid": 452.2,
+    "rmsDB": -15.54,
+    "spectralDistance": 0.375,
+    "impactDB": -13.5
+  },
+  {
+    "second": 22,
+    "centroid": 304.9,
+    "rmsDB": -24.3,
+    "spectralDistance": 0.441,
+    "impactDB": -23.7
+  }
+]

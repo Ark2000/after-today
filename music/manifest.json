@@ -1,0 +1,255 @@
+{
+  "flight": {
+    "file": "flight.mp3",
+    "loop": 0,
+    "dur": 25.6499773,
+    "bpm": 120,
+    "gain": 1.0,
+    "unused": true
+  },
+  "home": {
+    "file": "home.mp3",
+    "loop": 72.0,
+    "dur": 74.4,
+    "bpm": 60,
+    "gain": 1.0
+  },
+  "zhao": {
+    "file": "zhao.mp3",
+    "loop": 70.0,
+    "dur": 72.4,
+    "bpm": 72,
+    "gain": 1.0
+  },
+  "velan": {
+    "file": "velan.mp3",
+    "loop": 71.111111111,
+    "dur": 73.5111111,
+    "bpm": 108,
+    "gain": 1.0
+  },
+  "muzak": {
+    "file": "muzak.mp3",
+    "loop": 80.0,
+    "dur": 82.4,
+    "bpm": 96,
+    "gain": 1.0
+  },
+  "sfx_tick": {
+    "file": "sfx_tick.mp3",
+    "loop": 0,
+    "dur": 0.1055556,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_swipe": {
+    "file": "sfx_swipe.mp3",
+    "loop": 0,
+    "dur": 0.32,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_flip": {
+    "file": "sfx_flip.mp3",
+    "loop": 0,
+    "dur": 0.3699773,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_thud": {
+    "file": "sfx_thud.mp3",
+    "loop": 0,
+    "dur": 0.2899773,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_rip": {
+    "file": "sfx_rip.mp3",
+    "loop": 0,
+    "dur": 0.4550113,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_scratch": {
+    "file": "sfx_scratch.mp3",
+    "loop": 0,
+    "dur": 0.0700227,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_up": {
+    "file": "sfx_up.mp3",
+    "loop": 0,
+    "dur": 0.66,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_down": {
+    "file": "sfx_down.mp3",
+    "loop": 0,
+    "dur": 0.6099773,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_friend": {
+    "file": "sfx_friend.mp3",
+    "loop": 0,
+    "dur": 1.22,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "sfx_end": {
+    "file": "sfx_end.mp3",
+    "loop": 0,
+    "dur": 2.5099773,
+    "bpm": 0,
+    "gain": 1.0
+  },
+  "uneasy": {
+    "file": "uneasy.mp3",
+    "loop": 75.0,
+    "dur": 77.4,
+    "bpm": 48,
+    "gain": 1.0
+  },
+  "family": {
+    "file": "family.mp3",
+    "loop": 68.571428571,
+    "dur": 70.9714286,
+    "bpm": 84,
+    "gain": 1.0
+  },
+  "office": {
+    "file": "office.mp3",
+    "loop": 66.0,
+    "dur": 68.4,
+    "bpm": 100,
+    "gain": 1.0
+  },
+  "machine": {
+    "file": "machine.mp3",
+    "loop": 73.043478261,
+    "dur": 75.4434921,
+    "bpm": 92,
+    "gain": 1.0
+  },
+  "feed": {
+    "file": "feed.mp3",
+    "loop": 73.846153846,
+    "dur": 76.2461678,
+    "bpm": 78,
+    "gain": 1.0
+  },
+  "night": {
+    "file": "night.mp3",
+    "loop": 64.8,
+    "dur": 67.2,
+    "bpm": 50,
+    "gain": 1.0
+  },
+  "sea": {
+    "file": "sea.mp3",
+    "loop": 80.0,
+    "dur": 82.4,
+    "bpm": 54,
+    "gain": 1.0
+  },
+  "march": {
+    "file": "march.mp3",
+    "loop": 61.395348837,
+    "dur": 63.7953288,
+    "bpm": 86,
+    "gain": 1.0
+  },
+  "alarm": {
+    "file": "alarm.mp3",
+    "loop": 66.666666667,
+    "dur": 69.0666667,
+    "bpm": 126,
+    "gain": 1.0
+  },
+  "meeting": {
+    "file": "meeting.mp3",
+    "loop": 78.947368421,
+    "dur": 81.3473469,
+    "bpm": 76,
+    "gain": 1.0
+  },
+  "end_good": {
+    "file": "end_good.mp3",
+    "loop": 56.470588235,
+    "dur": 58.8705669,
+    "bpm": 68,
+    "gain": 1.0
+  },
+  "end_bad": {
+    "file": "end_bad.mp3",
+    "loop": 49.655172414,
+    "dur": 52.0551927,
+    "bpm": 58,
+    "gain": 1.0
+  },
+  "dead": {
+    "file": "dead.mp3",
+    "loop": 27.692307692,
+    "dur": 29.7922902,
+    "bpm": 52,
+    "gain": 1.0
+  },
+  "machine2": {
+    "file": "machine2.mp3",
+    "loop": 65.454545455,
+    "dur": 67.8545578,
+    "bpm": 44,
+    "gain": 1.0
+  },
+  "feed2": {
+    "file": "feed2.mp3",
+    "loop": 68.571428571,
+    "dur": 70.9714286,
+    "bpm": 112,
+    "gain": 1.0
+  },
+  "family2": {
+    "file": "family2.mp3",
+    "loop": 67.5,
+    "dur": 69.9,
+    "bpm": 64,
+    "gain": 1.0
+  },
+  "office2": {
+    "file": "office2.mp3",
+    "loop": 68.0,
+    "dur": 70.4,
+    "bpm": 90,
+    "gain": 1.0
+  },
+  "march2": {
+    "file": "march2.mp3",
+    "loop": 72.0,
+    "dur": 74.4,
+    "bpm": 80,
+    "gain": 1.0
+  },
+  "night2": {
+    "file": "night2.mp3",
+    "loop": 78.260869565,
+    "dur": 80.6608617,
+    "bpm": 46,
+    "gain": 1.0
+  },
+  "zhao2": {
+    "file": "zhao2.mp3",
+    "loop": 72.972972973,
+    "dur": 75.3729705,
+    "bpm": 74,
+    "gain": 1.0
+  },
+  "velan2": {
+    "file": "velan2.mp3",
+    "loop": 68.275862069,
+    "dur": 70.675873,
+    "bpm": 116,
+    "gain": 1.0
+  }
+}

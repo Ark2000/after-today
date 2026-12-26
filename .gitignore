@@ -1,0 +1,16 @@
+# 由 src/build.py 生成
+/index.html
+/site/
+# 早期样板和过程文件
+/旧版-一句话卡牌.html
+/样板-顺手.html
+/style/
+/art/
+/src/old/
+/cover/alt/
+/cover/check*
+/music/flight.mp3
+/music/work/*.wav
+/music/work/*.sf3
+/music/work/libs/
+__pycache__/
