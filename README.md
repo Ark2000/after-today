@@ -32,7 +32,7 @@
 | `src/music.js` `music/` | 配乐播放和 25 首曲子、10 个音效 |
 | `src/art.js` | 浏览器没有 WebGL2 时用的平面插画 |
 
-首页的头条来自 [aihot.news](https://aihot.news/)，离线时使用内置的几条。
+日历上的头条来自 [aihot.news](https://aihot.news/)，每天清晨自动抓取并重新发布。
 
 ## 构建
 

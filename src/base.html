@@ -491,7 +491,7 @@ const iso=d=>{d=new Date(d);return d.getFullYear()+'-'+String(d.getMonth()+1).pa
 const zh=(d,full)=>{d=new Date(d);return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+(full?d.getDate()+'日':'')};
 const parse=t=>{const[a,b,c]=t.split('-').map(Number);return new Date(a,b-1,c)};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-let G=null,sample=null,busy=false,news=NEWS,newsNote='2026-12-25 摘自 AIHOT',V=null;
+let G=null,sample=null,busy=false,news=NEWS,newsNote='/*NEWSDATE*/ 取自 AIHOT',V=null;
 let pick={date:null,i:2,seed:null};
 const pickDate=()=>pick.date?parse(pick.date):today();
 const deck=()=>[...ROLES.filter(r=>r.t!='ai'||yr(pickDate())>=2025),{id:'custom',t:'folk',n:'任何人',d:'写下你想成为的那个人。'}];
@@ -625,5 +625,4 @@ paintSound();$('#snd').addEventListener('click',()=>setSound(!soundOn));
 window.claude?.hot?.snapshot(()=>({G,pick}));
 if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data??{});
 if(window.claude?.use)window.claude.use('sample').then(s=>{if(!s)return;sample=s;if(!P0&&!gone&&!sheet.open)show()}).catch(()=>{});
-else fetch('https://aihot.news/api/v1/items').then(r=>r.json()).then(d=>{const L=Object.values(d).find(Array.isArray).filter(x=>/^https:/.test(x.links?.aihot)&&!/^http/.test(x.title)).slice(0,8);if(L.length){news=L.map(x=>[x.title,x.links.aihot]);newsNote=iso(today())+' 实时取自 AIHOT'}}).catch(()=>{});
 </script></body></html>

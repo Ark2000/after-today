@@ -2,6 +2,8 @@ name: Publish After Today
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '20 22 * * *'  # 北京时间早上六点多，换上当天头条
   workflow_dispatch:
 
 permissions:
@@ -18,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 src/build.py
+      - run: python3 src/news.py && python3 src/build.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

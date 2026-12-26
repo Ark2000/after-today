@@ -3,7 +3,7 @@ import re,os,sys,json,base64,shutil
 sys.stdout.reconfigure(encoding='utf-8')
 D=os.path.dirname(os.path.abspath(__file__));R=lambda f:open(D+'/'+f,encoding='utf-8').read()
 M=D+'/../music/';MAN={k:v for k,v in json.load(open(M+'manifest.json',encoding='utf-8')).items() if not v.get('unused')}
-t=R('base.html').replace('/*SKINS*/',R('skins.css')+R('stage.css')).replace('/*NEWS*/[]',R('news.json'))
+t=R('base.html').replace('/*SKINS*/',R('skins.css')+R('stage.css')).replace('/*NEWS*/[]',R('news.json')).replace('/*NEWSDATE*/',json.load(open(D+'/news.date.json')))
 art='const {apic,WHITE,man,DEF}=(()=>{'+R('art0.js')+'\n'+R('art.js')+'\nreturn{apic,WHITE,man,DEF}})();'
 t=t.replace('/*ART*/',art).replace('/*SCENES*/',R('scenes.js')).replace('/*PLAY*/',R('play.js')).replace('/*MUSIC*/',R('music.js').replace('/*MANIFEST*/{}',json.dumps(MAN,separators=(',',':')))).replace('/*HOME*/',R('home.js')+'\n'+R('open3d.js')).replace('/*STAGE*/',R('stage.js')+'\n'+R('sets.js')+'\n'+R('pop.js')+'\n'+R('acts3d.js')).replace('/*HOME_CSS*/',R('home.css'))
 au='\n'.join(f'<script type="text/plain" id="m_{k}">{base64.b64encode(open(M+v["file"],"rb").read()).decode()}</script>' for k,v in MAN.items())
